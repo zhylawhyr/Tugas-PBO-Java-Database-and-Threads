@@ -1,6 +1,6 @@
 # 💰 Latihan Thread dan Database Java - Mini Expense Tracker
 
-Latihan/case study materi **Thread dan Database** pada Java ☕ Program mencatat **pengeluaran harian** beserta totalnya, menggunakan GUI Swing dan database MySQL.
+Latihan/case study materi **Thread dan Database** pada Java ☕ Program mencatat **pengeluaran harian** beserta totalnya, menggunakan GUI Swing dan database MySQL/MariaDB.
 
 ## 👤 Identitas
 
@@ -36,7 +36,7 @@ README.md
 
 | No | Komponen | Class | Fungsi di program |
 |:--:|---|---|---|
-| 1️⃣ | 🔌 **Connection** | `DatabaseConnection` | Membuka koneksi ke MySQL |
+| 1️⃣ | 🔌 **Connection** | `DatabaseConnection` | Membuka koneksi ke database |
 | 2️⃣ | 🧪 **Tes Koneksi** | `DBConnectTest` | Mengecek apakah koneksi berhasil |
 | 3️⃣ | 📦 **Model** | `Expense` | Menyimpan satu data pengeluaran |
 | 4️⃣ | 🗃️ **DAO** | `ExpenseDAO` | CRUD ke database |
@@ -46,9 +46,10 @@ README.md
 
 ## 🗃️ Penerapan Database
 
-- 📝 **PreparedStatement** → dipakai pada semua perintah SQL di `ExpenseDAO`
+- 📝 **PreparedStatement** → dipakai pada perintah CRUD di `ExpenseDAO`
 - 📋 **ResultSet** → membaca data pada `ambilSemua()`
 - 🔁 **Transaction** → `tambah()` dan `hapusSemua()` memakai `commit()` dan `rollback()`
+- 🔢 **Reset ID** → setelah data dihapus, `AUTO_INCREMENT` disesuaikan ke ID terbesar + 1
 
 ## 🧵 Penerapan Thread
 
@@ -57,9 +58,9 @@ Method `prosesDatabase()` menjalankan alur berikut:
 ```text
 Klik tombol
      ▼
-Tombol nonaktif + label "Saving..."
+Tombol nonaktif + label status ("Saving...", "Updating...", "Deleting...")
      ▼
-Proses database di thread baru
+Proses database di thread baru (jeda simulasi 5 detik)
      ▼
 SwingUtilities.invokeLater
      ▼
@@ -77,7 +78,7 @@ GUI diperbarui, tombol aktif kembali
 
 1. ➕ **Tambah:** isi nama item, nominal, dan tanggal, lalu klik Tambah.
 2. ✏️ **Ubah:** pilih data di tabel, perbaiki isinya, lalu klik Ubah.
-3. 🗑️ **Hapus:** pilih data di tabel, lalu klik Hapus.
+3. 🗑️ **Hapus:** pilih data di tabel, klik Hapus, lalu konfirmasi.
 4. 🧹 **Hapus Semua:** klik Hapus Semua, lalu konfirmasi.
 
 Total pengeluaran muncul di bagian bawah ✅
@@ -86,10 +87,6 @@ Kalau input salah, muncul pesan peringatan ⚠️
 ---
 
 ## 📷 Screenshot
-
-**Tes koneksi database:**
-
-![Tes Koneksi](screenshots/0-koneksi.png)
 
 **Tampilan awal:**
 
@@ -103,17 +100,25 @@ Kalau input salah, muncul pesan peringatan ⚠️
 
 ![Tambah](screenshots/3-tambah.png)
 
+**Proses updating:**
+
+![Updating](screenshots/4-updating.png)
+
 **Ubah data:**
 
-![Ubah](screenshots/4-ubah.png)
+![Ubah](screenshots/5-ubah.png)
 
-**Hapus data:**
+**Konfirmasi hapus:**
 
-![Hapus](screenshots/5-hapus.png)
+![Konfirmasi Hapus](screenshots/6-konfirmasi-hapus.png)
+
+**Proses deleting:**
+
+![Deleting](screenshots/7-deleting.png)
 
 **Isi database:**
 
-![Database](screenshots/6-database.png)
+![Database](screenshots/8-database.png)
 
 ---
 
