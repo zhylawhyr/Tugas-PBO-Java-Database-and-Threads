@@ -1,4 +1,4 @@
-# 💰 Latihan Thread dan Database Java - Mini Expense Tracker
+# 💰 ExpenseApp - Catatan Pengeluaran Harian 
 
 Latihan/case study materi **Thread dan Database** pada Java ☕ Program mencatat **pengeluaran harian** beserta totalnya, menggunakan GUI Swing dan database MySQL/MariaDB.
 
