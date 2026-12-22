@@ -90,35 +90,35 @@ Kalau input salah, muncul pesan peringatan ⚠️
 
 **Tampilan awal:**
 
-![Tampilan Awal](screenshots/1-utama.png)
+![Tampilan Awal](screenshotss/1-utama.png)
 
 **Proses saving:**
 
-![Saving](screenshots/2-saving.png)
+![Saving](screenshotss/2-saving.png)
 
 **Tambah data:**
 
-![Tambah](screenshots/3-tambah.png)
+![Tambah](screenshotss/3-tambah.png)
 
 **Proses updating:**
 
-![Updating](screenshots/4-updating.png)
+![Updating](screenshotss/4-updating.png)
 
 **Ubah data:**
 
-![Ubah](screenshots/5-ubah.png)
+![Ubah](screenshotss/5-ubah.png)
 
 **Konfirmasi hapus:**
 
-![Konfirmasi Hapus](screenshots/6-konfirmasi-hapus.png)
+![Konfirmasi Hapus](screenshotss/6-konfirmasi-hapus.png)
 
 **Proses deleting:**
 
-![Deleting](screenshots/7-deleting.png)
+![Deleting](screenshotss/7-deleting.png)
 
 **Isi database:**
 
-![Database](screenshots/8-database.png)
+![Database](screenshotss/8-database.png)
 
 ---
 
